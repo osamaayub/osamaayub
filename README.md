@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 &nbsp;
-<a href="https://osama-ayubpersonal.vercel.app/">
+<a href="https://osamaayubdev.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
 &nbsp;
@@ -91,7 +91,7 @@ const osama = {
   role: "Full-Stack Software Engineer",
   location: "Lahore, Pakistan",
   availability: ["Remote roles", "Freelance projects"],
-  portfolio: "https://osama-ayubpersonal.vercel.app/",
+  portfolio: "https://osamaayubdev.vercel.app/",
 
   languages: ["TypeScript", "JavaScript", "SQL", "HTML", "CSS"],
 
@@ -455,7 +455,7 @@ Interested in building SaaS products, developer tools, AI-powered applications, 
   <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
 </a>
 &nbsp;
-<a href="https://osama-ayubpersonal.vercel.app/">
+<a href="https://osamaayubdev.vercel.app/">
   <img src="https://img.shields.io/badge/Explore_My_Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio" />
 </a>
 &nbsp;
