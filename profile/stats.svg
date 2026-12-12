@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Osama Ayub&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 242, Total Commits  (last year) : 1554, Total PRs: 295, Total Issues: 12, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 242, Total Commits  (last year) : 1562, Total PRs: 295, Total Issues: 12, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 52.164137532428875;
+        stroke-dashoffset: 52.15205871497657;
       }
     }
   
